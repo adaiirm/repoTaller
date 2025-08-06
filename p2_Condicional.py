@@ -8,7 +8,11 @@ A continuación se muestra la estructura de control if. El programa
 
 edad = int(input("Ingresa tu edad: "))
 
-if edad >= 18:
+if edad >= 18 and edad <= 30:
+    print("Eres mayor de edad.")
+    print("Eres mayor de edad.")
+    print("Eres mayor de edad.")
+    print("Eres mayor de edad.")
     print("Eres mayor de edad.")
 elif edad > 0:
     print("Eres menor de edad.")
